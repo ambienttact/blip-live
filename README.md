@@ -20,6 +20,10 @@ Full-size carousel links use the same original-resolution PNGs.
 
 ## GitHub Pages
 
-When ready, publish the repository's main branch from its root directory.
-The .nojekyll file allows these static assets to be served directly.
-No build process or package installation is required.
+This project is published from the repository's `main` branch at
+https://bliplive.salesforceresearch.ai/blip-live/.
+
+The family-level custom domain is owned by the `ambienttact.github.io`
+repository, so this project repository intentionally does not contain a
+`CNAME` file. The `.nojekyll` file allows the static assets to be served
+directly. No build process or package installation is required.
